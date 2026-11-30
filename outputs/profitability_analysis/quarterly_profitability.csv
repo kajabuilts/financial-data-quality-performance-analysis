@@ -1,0 +1,5 @@
+quarter,total_shipments,shipments,distance_km,revenue_eur,carrier_cost_eur,contribution_eur,negative_shipments,positive_shipments,warning_shipments,excluded_shipments,coverage_pct,contribution_margin_pct,revenue_per_km,carrier_cost_per_km,contribution_per_km,average_revenue_per_shipment,average_cost_per_shipment,average_contribution_per_shipment,average_distance_km,negative_contribution_rate_pct
+2025Q1,1216,1212,805098,860318.26,654992.66,205325.6,0,1212,14,4,99.6711,23.8662,1.0686,0.8136,0.255,709.8335,540.423,169.4106,664.2723,0.0
+2025Q2,1134,1133,747965,808885.62,612216.33,196669.29,0,1133,10,1,99.9118,24.3136,1.0814,0.8185,0.2629,713.9326,540.3498,173.5828,660.1633,0.0
+2025Q3,1242,1237,817925,882835.45,672411.56,210423.89,0,1237,11,5,99.5974,23.835,1.0794,0.8221,0.2573,713.6907,543.5825,170.1082,661.2167,0.0
+2025Q4,1408,1403,927520,1000341.06,819210.4,181130.66,73,1330,10,5,99.6449,18.1069,1.0785,0.8832,0.1953,713.0015,583.8991,129.1024,661.0976,5.2031

@@ -1,0 +1,4 @@
+scenario,shipments,revenue_eur,carrier_cost_eur,contribution_eur,contribution_margin_pct,negative_shipments,coverage_pct
+ALL_ELIGIBLE,4985,3552380.39,2758830.95,793549.44,22.34,73,99.7
+WITHOUT_SELECTED_LEDGER_WARNINGS,4940,3520387.23,2734757.91,785629.32,22.32,73,98.8
+WARNING_POPULATION,45,31993.16,24073.04,7920.12,24.76,0,0.9
