@@ -1,0 +1,16 @@
+injected_case_id,issue_type,invoice_id,detail,expected_control,detected_above_30_days
+CASE0101,LATE_POSTING,INV005102,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0102,LATE_POSTING,INV008836,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0103,LATE_POSTING,INV003798,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0104,LATE_POSTING,INV009112,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0105,LATE_POSTING,INV000798,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0106,LATE_POSTING,INV005969,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0107,LATE_POSTING,INV007578,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0108,LATE_POSTING,INV005735,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0109,LATE_POSTING,INV009888,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0110,LATE_POSTING,INV008256,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0111,LATE_POSTING,INV006950,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0112,LATE_POSTING,INV009451,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0113,LATE_POSTING,INV002538,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0114,LATE_POSTING,INV007037,"Posting lag 65 days; review, not proof of error",C12,True
+CASE0115,LATE_POSTING,INV000188,"Posting lag 65 days; review, not proof of error",C12,True

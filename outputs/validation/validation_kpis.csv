@@ -1,0 +1,8 @@
+metric,value
+Total injected cases,135.0
+Detected injected cases,135.0
+Missed injected cases,0.0
+Overall recall pct,100.0
+Missed detection rate pct,0.0
+Additional control findings,898.0
+Validated issue types,10.0
