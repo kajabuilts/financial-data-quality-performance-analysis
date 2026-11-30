@@ -1,0 +1,16 @@
+metric,value
+invoice_rows,10663.0
+review_invoice_rows,40.0
+eligible_invoice_rows,10623.0
+open_receivable_count,518.0
+open_payable_count,610.0
+open_receivables_eur,305346.12
+open_payables_eur,327545.68
+overdue_receivables_eur,305346.12
+overdue_payables_eur,327545.68
+overdue_receivables_pct,100.0
+overdue_payables_pct,100.0
+net_open_ar_ap_position_eur,-22199.56
+overpaid_invoice_count,15.0
+overpayment_eur,375.0
+review_gross_amount_eur,29744.77

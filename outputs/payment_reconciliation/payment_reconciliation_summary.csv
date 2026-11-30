@@ -1,0 +1,7 @@
+control_id,control_name,result_rows,absolute_flagged_amount_eur,status
+C13,duplicate_payments,10,12915.84,REVIEW
+C14,unmatched_payments,10,1500.0,REVIEW
+C15,non_positive_payments,0,0.0,PASS
+C16,payments_before_invoice,0,0.0,PASS
+C17,invoices_without_payments,464,370797.3,REVIEW
+C18,currency_mismatch,0,0.0,PASS
