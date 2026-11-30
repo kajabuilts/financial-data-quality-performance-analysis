@@ -1,0 +1,7 @@
+cost_center_id,region,description
+CC01,North,North operations
+CC02,South,South operations
+CC03,East,East operations
+CC04,West,West operations
+CC05,Central,Central operations
+CC06,International,International operations

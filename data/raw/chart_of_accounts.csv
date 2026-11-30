@@ -1,0 +1,10 @@
+account_id,account_name,account_type
+1100,Accounts receivable,asset
+1200,Input tax,asset
+2100,Accounts payable,liability
+2200,Output tax,liability
+4000,Transport revenue,revenue
+5000,Carrier costs,expense
+5100,Warehouse costs,expense
+5200,IT costs,expense
+5300,Administration costs,expense
