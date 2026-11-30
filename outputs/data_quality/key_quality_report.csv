@@ -1,0 +1,12 @@
+dataset,key,key_type,duplicate_excess,affected_rows,missing_keys,status
+invoices,invoice_row_id,Technical,0,0,0,PASS
+invoices,invoice_id,Business,15,30,0,REVIEW
+payments,payment_row_id,Technical,0,0,0,PASS
+payments,payment_id,Business,10,20,0,REVIEW
+general_ledger,ledger_line_id,Technical,0,0,0,PASS
+transport_operations,shipment_id,Business,0,0,0,PASS
+customers,customer_id,Reference,0,0,0,PASS
+suppliers,supplier_id,Reference,0,0,0,PASS
+cost_centers,cost_center_id,Reference,0,0,0,PASS
+chart_of_accounts,account_id,Reference,0,0,0,PASS
+budget,month + cost_center_id + category,Composite,0,0,0,PASS

@@ -1,0 +1,9 @@
+check_name,invalid_references,status
+Invoice cost center,0,PASS
+Ledger cost center,0,PASS
+Ledger invoice,0,PASS
+Ledger account,0,PASS
+Payment invoice,10,REVIEW
+Invoice shipment,0,PASS
+Sales customer,0,PASS
+Purchase supplier,0,PASS
