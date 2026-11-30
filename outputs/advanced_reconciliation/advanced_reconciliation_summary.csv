@@ -1,0 +1,7 @@
+control_id,control_name,result_rows,absolute_difference_eur,net_difference_eur,status
+C07,tax_amount_validation,15,149.85,149.85,REVIEW
+C08,net_amount_reconciliation,25,687.5,-687.5,REVIEW
+C09,tax_ledger_reconciliation,15,149.85,149.85,REVIEW
+C10,gross_amount_reconciliation,30,712.35,-412.65,REVIEW
+C11,unexpected_ledger_accounts,0,,,PASS
+C12,posting_period_mismatch,903,,,REVIEW

@@ -1,0 +1,1 @@
+invoice_row_id,invoice_id,invoice_type,net_eur,tax_eur,gross_eur,expected_gross_eur,difference_eur

@@ -1,0 +1,7 @@
+control_id,control_name,control_type,result_rows,status
+C01,invoice_arithmetic,EXCEPTION,0,PASS
+C02,invalid_due_dates,EXCEPTION,0,PASS
+C03,missing_ledger_entries,EXCEPTION,15,REVIEW
+C04,unbalanced_journals,EXCEPTION,10,REVIEW
+C05,cost_center_mismatch,EXCEPTION,15,REVIEW
+C06,observed_tax_rates,PROFILE,10663,INFORMATIONAL
