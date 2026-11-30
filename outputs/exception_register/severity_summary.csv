@@ -1,0 +1,5 @@
+severity,severity_rank,findings,share_pct
+CRITICAL,1,10,0.65
+HIGH,2,225,14.59
+MEDIUM,3,41,2.66
+LOW,4,1266,82.1

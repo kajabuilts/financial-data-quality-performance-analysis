@@ -1,0 +1,14 @@
+control_id,exception_category,amount_basis,findings,quantified_findings,flagged_amount_eur
+C03,Missing ledger entry,FLAGGED_DOCUMENT_VALUE,15,15,11610.75
+C04,Unbalanced journal,DISCREPANCY,10,10,125.0
+C05,Cost center mismatch,NOT_QUANTIFIED,15,0,
+C07,Incorrect tax amount,DISCREPANCY,15,15,149.85
+C08,Net amount mismatch,DISCREPANCY,25,25,687.5
+C09,Tax ledger mismatch,DISCREPANCY,15,15,149.85
+C10,Gross amount mismatch,DISCREPANCY,30,30,712.35
+C12,Posting period mismatch,NOT_QUANTIFIED,903,0,
+C13,Duplicate payment identifier,FLAGGED_GROUP_VALUE,10,10,12915.84
+C14,Unmatched payment,FLAGGED_PAYMENT_VALUE,10,10,1500.0
+C17,Invoice without payment,FLAGGED_DOCUMENT_VALUE,464,464,370797.3
+DQ01,Duplicate invoice identifier,NOT_QUANTIFIED,15,0,
+WC01,Invoice overpayment,DISCREPANCY,15,15,375.0
