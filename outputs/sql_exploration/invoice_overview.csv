@@ -1,0 +1,3 @@
+invoice_type,invoice_rows,total_net_eur,total_tax_eur,total_gross_eur
+PURCHASE,5659,3737146.3,684392.5,4421538.8
+SALES,5004,3566149.68,660055.62,4226205.3
